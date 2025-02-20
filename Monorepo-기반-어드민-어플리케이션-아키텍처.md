@@ -13,6 +13,7 @@
 프로젝트는 모노레포 구조를 채택하여 코드의 재사용성과 관리 효율성을 높입니다.
 
 <antArtifact identifier="architecture-diagram" type="application/vnd.ant.mermaid" title="모노레포 구조도">
+```mermaid
 graph TD
     A[src] --> B[apps]
     A --> C[features]
@@ -28,7 +29,7 @@ graph TD
     D --> D2[디자인 시스템]
     D --> D3[상태관리]
     D --> D4[API 모듈]
-
+```
 
 ## 어플리케이션 (apps)
 
